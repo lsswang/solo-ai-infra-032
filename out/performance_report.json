@@ -1,0 +1,27 @@
+{
+  "budget_pass": {
+    "cold_plus_recover_le_4s": true,
+    "memory_le_limit": true,
+    "steady_le_9s": true
+  },
+  "cold_budget_seconds": 4.0,
+  "cold_review_rounds": 6,
+  "external_wall_seconds": {
+    "cold": 1.1143,
+    "cold_plus_recover": 2.0995,
+    "recover": 0.9852,
+    "steady": 0.9516,
+    "warm_excluded_from_budget": 0.9273
+  },
+  "first_verifiable_report_after_recovery": "RPT-05ab384809471ac6",
+  "interrupt_raised_and_rolled_back": true,
+  "memory_limit_bytes": 996147200,
+  "process_peak_rss_bytes": {
+    "cold": 231292928,
+    "recover": 231645184,
+    "steady": 231743488,
+    "warm": 229212160
+  },
+  "steady_budget_seconds": 9.0,
+  "sum_of_process_peak_rss_bytes": 923893760
+}

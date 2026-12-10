@@ -1,0 +1,299 @@
+{
+  "calibers": [
+    {
+      "caliber_id": "CAL-1fb9d829649a027f",
+      "mode": "centralized",
+      "ref_count": 420
+    },
+    {
+      "caliber_id": "CAL-4c738024939677ce",
+      "mode": "dual_station",
+      "ref_count": 340
+    },
+    {
+      "caliber_id": "CAL-a9c33e162f799c26",
+      "mode": "centralized",
+      "ref_count": 340
+    },
+    {
+      "caliber_id": "CAL-aa4b148b8cdafeeb",
+      "mode": "centralized",
+      "ref_count": 339
+    },
+    {
+      "caliber_id": "CAL-159a7903d8b2bda3",
+      "mode": "centralized",
+      "ref_count": 210
+    },
+    {
+      "caliber_id": "CAL-fa421c4759e3384c",
+      "mode": "centralized",
+      "ref_count": 210
+    },
+    {
+      "caliber_id": "CAL-456256862225002d",
+      "mode": "dual_station",
+      "ref_count": 341
+    }
+  ],
+  "counts": {
+    "channels": 8,
+    "flagged_drift": 80,
+    "references": 420,
+    "review_photos": 60,
+    "stable_references": 340
+  },
+  "elapsed_seconds_main_scenario": 0.0648,
+  "flip_count": 6,
+  "flips": [
+    {
+      "item_id": "REV-0004",
+      "new_grade": "MEDIUM",
+      "new_score": 2.076545402854614,
+      "old_grade": "LOW",
+      "old_score": 1.663573405957767
+    },
+    {
+      "item_id": "REV-0010",
+      "new_grade": "MEDIUM",
+      "new_score": 2.1142066651346125,
+      "old_grade": "LOW",
+      "old_score": 1.467949342091455
+    },
+    {
+      "item_id": "REV-0011",
+      "new_grade": "MEDIUM",
+      "new_score": 2.4130473467401568,
+      "old_grade": "LOW",
+      "old_score": 1.7138554792924925
+    },
+    {
+      "item_id": "REV-0016",
+      "new_grade": "MEDIUM",
+      "new_score": 2.1448529809181753,
+      "old_grade": "LOW",
+      "old_score": 1.4931671842315906
+    },
+    {
+      "item_id": "REV-0048",
+      "new_grade": "MEDIUM",
+      "new_score": 2.0019874223211116,
+      "old_grade": "LOW",
+      "old_score": 1.7919687645591804
+    },
+    {
+      "item_id": "REV-0051",
+      "new_grade": "MEDIUM",
+      "new_score": 2.047303036314699,
+      "old_grade": "LOW",
+      "old_score": 1.835276804393547
+    }
+  ],
+  "information_exchange_bytes": {
+    "add_back_dual_station": 576,
+    "new_dual_station": 576,
+    "old_centralized": 0
+  },
+  "information_exchange_detail": {
+    "add_back_dual_station": {
+      "message_count": 3,
+      "messages": [
+        {
+          "bytes": 192,
+          "name": "MainThread:partial_moments",
+          "shape": "moments(C=8)"
+        },
+        {
+          "bytes": 192,
+          "name": "MainThread:partial_moments",
+          "shape": "moments(C=8)"
+        },
+        {
+          "bytes": 192,
+          "name": "merge:combined_moments",
+          "shape": "moments(C=8)"
+        }
+      ],
+      "total_bytes": 576
+    },
+    "new_dual_station": {
+      "message_count": 3,
+      "messages": [
+        {
+          "bytes": 192,
+          "name": "MainThread:partial_moments",
+          "shape": "moments(C=8)"
+        },
+        {
+          "bytes": 192,
+          "name": "MainThread:partial_moments",
+          "shape": "moments(C=8)"
+        },
+        {
+          "bytes": 192,
+          "name": "merge:combined_moments",
+          "shape": "moments(C=8)"
+        }
+      ],
+      "total_bytes": 576
+    },
+    "old_centralized": {
+      "message_count": 1,
+      "messages": [
+        {
+          "bytes": 0,
+          "name": "centralized:no_cross_station_transfer",
+          "shape": "(0,)"
+        }
+      ],
+      "total_bytes": 0
+    }
+  },
+  "invariant_checks": {
+    "all_fingerprints_identical": true,
+    "channel_7_marked_uncalibrated_everywhere": true,
+    "constant_channel": 6,
+    "constant_channel_all_finite": true,
+    "delayed_lookup_on_old_caliber": {
+      "channel_results": [
+        {
+          "channel": 0,
+          "constant": false,
+          "deviation": 1.467949342091455,
+          "finite": true,
+          "uncalibrated": false
+        },
+        {
+          "channel": 1,
+          "constant": false,
+          "deviation": 0.2772817875629036,
+          "finite": true,
+          "uncalibrated": false
+        },
+        {
+          "channel": 2,
+          "constant": false,
+          "deviation": 0.10630615146579978,
+          "finite": true,
+          "uncalibrated": false
+        },
+        {
+          "channel": 3,
+          "constant": false,
+          "deviation": 0.11992350910136748,
+          "finite": true,
+          "uncalibrated": false
+        },
+        {
+          "channel": 4,
+          "constant": false,
+          "deviation": 0.005010989167479049,
+          "finite": true,
+          "uncalibrated": false
+        },
+        {
+          "channel": 5,
+          "constant": false,
+          "deviation": 0.008481604502077376,
+          "finite": true,
+          "uncalibrated": false
+        },
+        {
+          "channel": 6,
+          "constant": true,
+          "deviation": 0.0,
+          "finite": true,
+          "uncalibrated": false
+        },
+        {
+          "channel": 7,
+          "constant": false,
+          "deviation": 0.0,
+          "finite": true,
+          "uncalibrated": true
+        }
+      ],
+      "grade": 0,
+      "grade_name": "LOW",
+      "item_id": "REV-0010",
+      "n_calibrated_channels": 7,
+      "score": 1.467949342091455
+    },
+    "no_non_finite_anywhere": true,
+    "old_caliber_ref_count": 420,
+    "old_report_recovers_actual_refs": true,
+    "same_title_diff_sources": [
+      "dual-cpu-after:stable-340-merged-stations",
+      "dual-cpu-before:full-420-centralized",
+      "lab-recheck:stable-340-centralized"
+    ],
+    "same_titles": [
+      "NIR漂移口径"
+    ],
+    "uncalibrated_channel": 7
+  },
+  "reports": [
+    {
+      "caliber_id": "CAL-1fb9d829649a027f",
+      "items": 60,
+      "report_id": "RPT-efccd4e1d0f2b30f",
+      "source": "dual-cpu-before:full-420-centralized",
+      "title": "NIR漂移口径"
+    },
+    {
+      "caliber_id": "CAL-4c738024939677ce",
+      "items": 60,
+      "report_id": "RPT-c67db367e25e9a8c",
+      "source": "dual-cpu-after:stable-340-merged-stations",
+      "title": "NIR漂移口径"
+    },
+    {
+      "caliber_id": "CAL-a9c33e162f799c26",
+      "items": 60,
+      "report_id": "RPT-19ba8500407be3a1",
+      "source": "lab-recheck:stable-340-centralized",
+      "title": "NIR漂移口径"
+    },
+    {
+      "caliber_id": "CAL-aa4b148b8cdafeeb",
+      "items": 60,
+      "report_id": "RPT-1e3f0e95646e368f",
+      "source": "stable-340-minus-1",
+      "title": "NIR漂移口径-单张撤下"
+    },
+    {
+      "caliber_id": "CAL-159a7903d8b2bda3",
+      "items": 60,
+      "report_id": "RPT-ca206cee78e20728",
+      "source": "station-A-only:210",
+      "title": "NIR漂移口径-部分工位A"
+    },
+    {
+      "caliber_id": "CAL-fa421c4759e3384c",
+      "items": 60,
+      "report_id": "RPT-b337ebb825f23a9f",
+      "source": "station-B-only:210",
+      "title": "NIR漂移口径-部分工位B"
+    },
+    {
+      "caliber_id": "CAL-456256862225002d",
+      "items": 60,
+      "report_id": "RPT-eab895260f00b604",
+      "source": "stable-340-plus-1",
+      "title": "NIR漂移口径-加回一张"
+    },
+    {
+      "caliber_id": "CAL-1fb9d829649a027f",
+      "items": 60,
+      "report_id": "RPT-efccd4e1d0f2b30f",
+      "source": "dual-cpu-before:full-420-centralized",
+      "title": "NIR漂移口径"
+    }
+  ],
+  "review_fingerprint": "c30c19d3a5c586ba4a58c58ff0ef898f57e5a052c363182e5ccb473ccfe829d3",
+  "torch": {
+    "device": "cpu",
+    "dtype": "float64",
+    "num_threads": 1
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "elapsed_seconds": 0.03555295799742453,
+  "interrupt_raised": true,
+  "interrupted_caliber_id": "CAL-e727a982700aa718",
+  "mode": "cold",
+  "peak_rss_bytes": 231292928,
+  "report_ids": [
+    "RPT-c67db367e25e9a8c",
+    "RPT-c67db367e25e9a8c",
+    "RPT-c67db367e25e9a8c",
+    "RPT-c67db367e25e9a8c",
+    "RPT-c67db367e25e9a8c",
+    "RPT-c67db367e25e9a8c"
+  ],
+  "review_rounds": 6
+}
